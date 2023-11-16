@@ -1,0 +1,2 @@
+## Inventariseren
+Op 13-11-2023 hebben we de opdracht gekregen om onze website die we gemaakt hadden voor SPATwater, onder te verdelen in componenten. Dit moest ik samen met het team gaan doen, zodat iedereen een component heeft waar die aan kon werken. Na het analyseren van de website, hadden we een aantal componenten. Dit zijn: de navigatie, expertise, de sectie waar de tekst en foto links of rechts staan, de kaart van de projecten, team, footer en de nog niet bestaande contactformulier. Zelf heb ik gekozen voor de footer. Hierna ben ik door gegaan naar de ontwerpfase.
