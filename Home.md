@@ -1,0 +1,10 @@
+Neem eens een kijkje door mijn wiki:
+
+* 🔍  [Analyseren]()
+* ✏️  [Ontwerpen]()
+* 🔨  [Bouwen]()
+* 📑  [Integreren]()
+* 🎮  [Testen]()
+
+Neem eens een kijkje door de applicatie:
+* 💻 [Code](https://github.com/Amberhva/dont-repeat-yourself-component-building-block)
