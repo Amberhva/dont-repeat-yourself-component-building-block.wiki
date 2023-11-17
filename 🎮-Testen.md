@@ -39,5 +39,5 @@ De footer is volledig responsive. Zie hieronder:
 
 
 ## JavaScript disabled
-De footer heeft geen JavaScript dus ik wist meteen welk resultaat ik zou krijgen. Maar ik dacht ik ga toch voor de zekerheid testen.. Gelukkig had ik gelijk en werkt de footer nog nadat ik JavaScript disabled heb aangezet.
+De footer heeft geen JavaScript dus ik wist meteen welk resultaat ik zou krijgen. Maar ik dacht ik ga toch voor de zekerheid testen.. Gelukkig had ik gelijk en werkt de footer nog nadat ik JavaScript disabled heb aangezet. Ik heb een klein onderzoekje gedaan en ik ben achter ```Feature Detection``` gekomen. Dit is een handige manier om te kijken of een browser een bepaalde stuk code support. Als dit niet het geval is, wordt er een andere code gerunt waardoor de browser de website kan blijven werken. Zie hier de bron: [Implementing feature detection ](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/Feature_detection)
 ![image](https://github.com/Amberhva/dont-repeat-yourself-component-building-block/assets/112861033/3c0b75dd-5f8e-43b1-956a-1aefa9d863de)
