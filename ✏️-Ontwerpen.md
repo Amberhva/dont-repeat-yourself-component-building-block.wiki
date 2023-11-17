@@ -4,7 +4,7 @@ Ik heb een morphological chart gemaakt waar ik verschillende variaties van mijn 
 ![0ffc5619-2089-45fd-a86b-b6301501c242](https://github.com/Amberhva/dont-repeat-yourself-component-building-block/assets/112861033/ceb1ad4e-3a48-4dc7-a634-ebe70db552d0)
 
 ## Breakdown schets 
-Daarna heb ik een breakdown schets gemaakt van het ontwerp waar ik de HTML laat zien, maar ook de CSS.
+Daarna heb ik een breakdown schets gemaakt van het ontwerp waar ik de HTML laat zien, maar ook de CSS. Later heb ik ook aria-labels toegevoegd aan de linkjes voor extra toegankelijkheid.
 ![bd2c4a9e-b779-43c3-b296-69178305733a](https://github.com/Amberhva/dont-repeat-yourself-component-building-block/assets/112861033/f242bc9d-3001-481e-b3e1-3acbc7353286)
 
 ## Breakdown schets 2.0
