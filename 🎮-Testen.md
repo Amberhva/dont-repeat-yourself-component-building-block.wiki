@@ -25,6 +25,9 @@ Hier wordt aangegeven om ongebruikte Javascript te verminderen/te verwijderen.
 
 ![image](https://github.com/Amberhva/dont-repeat-yourself-component-building-block/assets/112861033/5a7ea48c-bee4-4316-acc8-9f924f983ce6)
 
+## Progressive enhancement
+Voor de progressive enhancement is er verder niet veel aan te doen. Ik had dit aan ChatGPT gevraagd waarop hij antwoordde dat ik ```rel="noopener noreferrer``` gebruik voor linkjes. Dit heeft te maken met de veiligheid en privacy van de gebruiker. Maar omdat er in de footer alleen linkjes staan voor het navigeren op de huidige website, is het niet ter relevantie. Het is alleen ter relevantie bij het openen van externe links in een nieuw venster of tabblad. 
+
 ## JavaScript disabled
 De footer heeft geen JavaScript dus ik wist meteen welk resultaat ik zou krijgen. Maar ik dacht ik ga toch voor de zekerheid testen.. Gelukkig had ik gelijk en werkt de footer nog nadat ik JavaScript disabled heb aangezet.
 ![image](https://github.com/Amberhva/dont-repeat-yourself-component-building-block/assets/112861033/3c0b75dd-5f8e-43b1-956a-1aefa9d863de)
