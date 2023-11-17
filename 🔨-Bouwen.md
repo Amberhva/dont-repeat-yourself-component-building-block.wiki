@@ -30,9 +30,6 @@ Om de toegankelijkheid te verbeteren voor de footer, heb ik aria-labels toegevoe
   </article>
 ```
 
-## Performance
-De performance heeft al erg goed gescoord waardoor ik verder niets heb verbeterd.
-
 ## Responsiveness
 De footer is responsive voor zowel desktop als mobiel. Bij een minimale breedte van 720 pixels wordt de onderstaande code uitgevoerd.
 ```css
@@ -53,6 +50,9 @@ De footer is responsive voor zowel desktop als mobiel. Bij een minimale breedte 
     }
   }
 ```
+
+## Performance
+De performance heeft al erg goed gescoord waardoor ik verder niets heb verbeterd.
 
 ## Progressive Enhancement
 Hier heb ik verder geen aanpassingen gemaakt omdat dit niet nodig was.
