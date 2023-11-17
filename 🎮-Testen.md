@@ -28,6 +28,16 @@ Hier wordt aangegeven om ongebruikte Javascript te verminderen/te verwijderen.
 ## Progressive enhancement
 Voor de progressive enhancement is er verder niet veel aan te doen. Ik had dit aan ChatGPT gevraagd waarop hij antwoordde dat ik ```rel="noopener noreferrer``` gebruik voor linkjes. Dit heeft te maken met de veiligheid en privacy van de gebruiker. Maar omdat er in de footer alleen linkjes staan voor het navigeren op de huidige website, is het niet ter relevantie. Het is alleen ter relevantie bij het openen van externe links in een nieuw venster of tabblad. 
 
+## Responsiveness
+De footer is volledig responsive. Zie hieronder:
+
+### Mobiel
+![image](https://github.com/Amberhva/dont-repeat-yourself-component-building-block/assets/112861033/a16e352e-24c9-407c-ab0d-ede1835eb797)
+
+### Desktop
+![image](https://github.com/Amberhva/dont-repeat-yourself-component-building-block/assets/112861033/211d0990-6241-4c75-b407-bee40e8db377)
+
+
 ## JavaScript disabled
 De footer heeft geen JavaScript dus ik wist meteen welk resultaat ik zou krijgen. Maar ik dacht ik ga toch voor de zekerheid testen.. Gelukkig had ik gelijk en werkt de footer nog nadat ik JavaScript disabled heb aangezet.
 ![image](https://github.com/Amberhva/dont-repeat-yourself-component-building-block/assets/112861033/3c0b75dd-5f8e-43b1-956a-1aefa9d863de)
